@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PROJECT WEBSITE UAS</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Rubik&amp;display=swap">
+
+    <link rel="stylesheet" href="assets/css/aos.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="preload" href="assets/css/aos.css" as="style">
+    <link rel="preload" href="assets/css/owl.carousel.min.css" as="style">
+    <link rel="preload" href="assets/css/bootstrap.min.css" as="style"/>
+    <link rel="preload" href="assets/css/bootstrap-icons.min.css" as="style"/>
+    <link rel="preload" href="assets/css/style.css" as="style"/>
+    
+    <style>
+        .section-bg {
+            position: relative;
+            background-image: url('assets/images/buku1.jpeg');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+        }
+        .section-bg::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            z-index: 1;
+        }
+        .section-bg > .container {
+            position: relative;
+            z-index: 2;
+        }
+        
+        #about {
+        position: relative;
+        background: linear-gradient(45deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%);
+        background-size: 400% 400%;
+        animation: gradientShift 15s ease infinite; 
+        min-height: 100vh; 
+        color: white; 
+        }
+        
+        @keyframes gradientShift {
+        0% {
+        background-position: 0% 50%;
+        }
+       50% {
+        background-position: 100% 50%;
+        }
+        100% {
+        background-position: 0% 50%;
+        }
+        }
+
+        #about::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.3); 
+        z-index: 1;
+        }
+
+        #about > .container {
+        position: relative;
+        z-index: 2;
+        }
+        #planning {
+        position: relative;
+        background: linear-gradient(45deg, #0f0f23 0%, #1a1a2e 25%, #16213e 50%, #0f3460 75%, #e94560 100%);
+        background-size: 400% 400%;
+        animation: futureShift 20s ease infinite; 
+        min-height: 100vh; 
+        color: white; 
+        }
+
+        @keyframes futureShift {
+        0% {
+        background-position: 0% 50%;
+        }
+        50% {
+        background-position: 100% 50%;
+        }
+        100% {
+        background-position: 0% 50%;
+           }
+        }
+
+        #planning::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.4); 
+        z-index: 1;
+        }
+
+        #planning > .container {
+        position: relative;
+        z-index: 2;
+        }
+
+        @keyframes gradientShift {
+        0% {
+        background-position: 0% 50%;
+        }
+       50% {
+        background-position: 100% 50%;
+        }
+        100% {
+        background-position: 0% 50%;
+        }
+        }
+
+        #about::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.3); 
+        z-index: 1;
+        }
+
+        #about > .container {
+        position: relative;
+        z-index: 2;
+        }
+         #about {
+        position: relative;
+        background: linear-gradient(45deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%);
+        background-size: 400% 400%;
+        animation: gradientShift 15s ease infinite; 
+        min-height: 100vh; 
+        color: white; 
+        }
+        
+        @keyframes gradientShift {
+        0% {
+        background-position: 0% 50%;
+        }
+       50% {
+        background-position: 100% 50%;
+        }
+        100% {
+        background-position: 0% 50%;
+        }
+        }
+
+        #about::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.3); 
+        z-index: 1;
+        }
+
+        #about > .container {
+        position: relative;
+        z-index: 2;
+        }
+        #about {
+        position: relative;
+        background: linear-gradient(45deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%);
+        background-size: 400% 400%;
+        animation: gradientShift 15s ease infinite; 
+        min-height: 100vh; 
+        color: white; 
+        }
+
+        @keyframes gradientShift {
+        0% {
+        background-position: 0% 50%;
+        }
+       50% {
+        background-position: 100% 50%;
+        }
+        100% {
+        background-position: 0% 50%;
+        }
+        }
+
+        #about::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.3); 
+        z-index: 1;
+        }
+
+        #about > .container {
+        position: relative;
+        z-index: 2;
+        }
+        .member-card img {
+            aspect-ratio: 1/1;
+            object-fit: cover;
+        }
+        .doc-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .testimonial-card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+    </style>
+</head>
+
+<body data-bs-theme="dark" data-bs-py="croll" data-bs-target="#navbar">
+    
+    <header id="header">
+        <nav id="navbar" class="navbar navbar-expand-md">
+            <div class="container">
+                <div class="navbar-brand logo">
+                    <span></span>
+                    <span class="logo-name"></span>PORTOFOLIO
+                    <span>
+                </div>
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarMenu">
+                    <div class="offcanvas-header">
+                        <a href="/" class="offcanvas-title navbar-brand logo" id="offcanvasNavbarMenu" data-aos="fade-down" data-aos-delay="600">
+                            <span></span>
+                            <span class="logo-name">KELOMPOK 7</span>
+                            <span></span>
+                        </a>
+                        <button type="button" class="navbar-toggler" data-bs-dismiss="offcanvas" aria-label="Close Navigation Menu"><i class="bi bi-x toggle-icon"></i></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav nav-underline justify-content-end flex-grow-1">
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="about.html" class="nav-link">About</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="member-profile.html" class="nav-link">Member Profile</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="skill.html" class="nav-link">Skill</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="planning.html" class="nav-link">Our Planning</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="project-history.html" class="nav-link">Project History</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="activity.html" class="nav-link">Our Activity</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="documentation.html" class="nav-link">Documentation</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="contact.html" class="nav-link">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <button class="btn border-0" id="switchTheme" data-aos="fade-down" data-aos-delay="600"><i class="bi bi-brightness-high-fill"></i></button>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle Navigation Menu" data-aos="fade-down" data-aos-delay="600"><i class="bi bi-list toggle-icon"></i></button>
+            </div>
+        </nav>
+    </header>
+
+    <section id="testimoni" class="py-5">
+        <div class="container">
+            <h6 class="text-center"><span class="btn btn-sm theme-button theme-text">TESTIMONIALS</span></h6>
+            <h2 class="section-heading text-center">Testimonials & Impressions</h2>
+            <p class="text-center muted-text mt-3 mb-5">Kesan dari dosen, guru pembimbing, dan teman</p>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-6">
+                    <div class="card testimonial-card p-4 shadow">
+                        <p class="mb-3 fst-italic">"Pengalaman membuat website portofolio ini sangat berharga bagi kami. Kami belajar bekerja sama, membagi tugas, dan menyelesaikan setiap tantangan secara bersama-sama. Hasilnya, kami berhasil membuat website yang rapi, fungsional, dan mencerminkan kerja keras seluruh anggota kelompok."</p>
+                        <h6 class="text-end mb-0">- Ketua Kelompok</h6>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card testimonial-card p-4 shadow">
+                        <p class="mb-3 fst-italic">"Project ini membantu kami memahami cara membuat tampilan web yang menarik sekaligus fungsional menggunakan HTML, Bootstrap, dan Node.Js"</p>
+                        <h6 class="text-end mb-0">- Anggota</h6>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card testimonial-card p-4 shadow">
+                        <p class="mb-3 fst-italic">"Website yang dibuat mudah digunakan, responsif, dan desainnya menarik.."</p>
+                        <h6 class="text-end mb-0">- Kelompok Lain</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <div class="container">
+            <p class="text-center copyright-text">Made with <span>HTML, CSS, JS</span> and a dash of <span class="heart-icon"><i class="bi bi-hearts"></i></span> By <span>Faiq</span>.</p>
+        </div>
+    </footer>
+
+    <button class="btn" id="backToTopButton" onclick="scrollToTop()" style="display: none;">
+        <span aria-label="Back to top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-up-square" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm8.5 9.5a.5.5 0 0 1-1 0V5.707L5.354 7.854a.5.5 0 1 1-.708-.708l3-3a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 5.707z"/>
+            </svg>
+        </span>
+    </button>
+
+    <script src="assets/js/aos.js" defer></script>
+    <script src="assets/js/jquery-3.7.1.min.js" defer></script>
+    <script src="assets/js/owl.carousel.min.js" defer></script>
+    <script src="assets/js/bootstrap.min.js" defer></script>
+    <script src="assets/js/script.js" defer></script>
+
+</body>
+</html>
